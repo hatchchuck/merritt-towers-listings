@@ -26,6 +26,17 @@
     },
     {
       "bldg": "200",
+      "unit": "8th Floor",
+      "price": 300000,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1269,
+      "status": "Active",
+      "mls": "1092805",
+      "desc": "TOP FLOOR WATERFRONT 2/2 -- EASTERN EXPOSURE OVER SYKES CREEK!!! This 8th floor unit with incredible natural water and skyline views is priced right for you to make it personal penthouse paradise. The open floorplan allows spectacular views from the kitchen, dining, living and primary bedrooms...and, of course, the enclosed balcony. Timing is perfect to purchase here with recent improvements in the immediate area and more to come. Merritt Towers Condo neighbors the beautiful Veterans Memorial Park, an 82-acre property and park within a 165-acre stormwater basin, featuring beautiful lakes, trails and a brand new amphitheater. Additionally, the largest capital project in the history of Central Merritt Island will soon be completed within 1/2 a mile in 2027 -- Health First's brand new 14-acre hospital and medical campus. Walk to restaurants, shops and salons at Merritt Square Mall. Enjoy the community pools, heated spa, sauna, pickleball, tennis, shuffleboard, and car wash amenities."
+    },
+    {
+      "bldg": "200",
       "unit": "409",
       "price": 313900,
       "beds": 2,
